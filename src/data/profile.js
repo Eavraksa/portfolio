@@ -35,12 +35,12 @@ export const profile = {
 
   // ✏️  Replace these placeholder links with your real ones.
   contact: {
-    email: 'raksa.eav@example.com',
+    email: 'eavraksa986@gmail.com',
     telegram: 'https://t.me/Eav Raksa',
     telegramHandle: '@Sza6789',
-    facebook: 'https://facebook.com/your.profile',
-    github: 'https://github.com/eavraksa12',
-    githubHandle: 'github.com/eavraksa12',
+    facebook: 'https://facebook.com/dom.app.52.profile',
+    github: 'https://github.com/eavraksa',
+    githubHandle: 'github.com/eavraksa',
     // Optional: paste a Formspree (https://formspree.io) endpoint to receive messages
     // directly. If left empty, the form opens the visitor's email app instead.
     formEndpoint: '',

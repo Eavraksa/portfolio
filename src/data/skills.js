@@ -7,8 +7,6 @@ export const skills = [
   { name: 'CSS', icon: 'css', level: 85, category: 'Frontend' },
   { name: 'JavaScript', icon: 'js', level: 80, category: 'Frontend' },
   { name: 'React JS', icon: 'react', level: 75, category: 'Frontend' },
-  { name: 'Flutter', icon: 'flutter', level: 70, category: 'Mobile' },
-  { name: 'Dart', icon: 'dart', level: 70, category: 'Mobile' },
   { name: 'Python', icon: 'python', level: 75, category: 'Programming' },
   { name: 'C / C++', icon: 'cpp', level: 70, category: 'Programming' },
   { name: 'Git & GitHub', icon: 'git', level: 80, category: 'Tools' },
