@@ -17,6 +17,27 @@
 
 export const defaultProjects = [
   {
+    id: 'block-paradise',
+    title: 'Block Paradise – Building Blocks & Blind Boxes',
+    short: 'An online shop for building block sets and blind boxes.',
+    description:
+      'Block Paradise is a website for browsing and buying building block sets and blind boxes. It is designed to be easy to use on phones and desktops and is deployed live on Vercel.',
+    tech: ['Web Development', 'Responsive Design', 'Vercel'],
+    image: '',
+    gradient: 'linear-gradient(135deg, #7c3aed 0%, #2563eb 60%, #38bdf8 100%)',
+    liveUrl: 'https://blockparadise.vercel.app/',
+    githubUrl: '',
+    features: [
+      'Building block sets and blind boxes catalog',
+      'Responsive layout for mobile and desktop',
+      'Deployed live on Vercel',
+    ],
+    role: 'Developer',
+    year: '2026',
+    status: 'Live',
+    gallery: [],
+  },
+  {
     id: 'caffee-coffee-house',
     title: 'Caffee – Coffee House Website',
     short: 'A website for a neighborhood coffee house: small-batch beans, honest food, and a warm brand feel.',
@@ -37,19 +58,19 @@ export const defaultProjects = [
     status: 'Live',
     gallery: [],
   },
-  {
-    id: 'block-paradise',
-    title: 'Block Paradise – Building Blocks & Blind Boxes',
-    short: 'An online shop for building block sets and blind boxes.',
+    {
+    id: 'bookcam',
+    title: 'BookCam – Online Bookstore',
+    short: 'An online bookstore for browsing and buying books.',
     description:
-      'Block Paradise is a website for browsing and buying building block sets and blind boxes. It is designed to be easy to use on phones and desktops and is deployed live on Vercel.',
+      'BookCam is an online bookstore website where visitors can browse books and shop online. It is built to be easy to use on both phones and desktops and is deployed live on Vercel.',
     tech: ['Web Development', 'Responsive Design', 'Vercel'],
     image: '',
-    gradient: 'linear-gradient(135deg, #7c3aed 0%, #2563eb 60%, #38bdf8 100%)',
-    liveUrl: 'https://blockparadise.vercel.app/',
+    gradient: 'linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%)',
+    liveUrl: 'https://book-cam.vercel.app/',
     githubUrl: '',
     features: [
-      'Building block sets and blind boxes catalog',
+      'Browse books online',
       'Responsive layout for mobile and desktop',
       'Deployed live on Vercel',
     ],
