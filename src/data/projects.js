@@ -1,4 +1,4 @@
-// ✏️  Your projects live here. Edit, replace or add objects to this array.
+//  Edit, replace or add objects to this array.
 // (You can also use the built-in editor at /#/admin — see README.)
 //
 // Fields:
@@ -16,6 +16,29 @@
 //   gallery     optional extra screenshots (array of URLs)
 
 export const defaultProjects = [
+    {
+    id: 'bookcam',
+    title: 'BookCam – Online Bookstore',
+    short: 'An online bookstore for browsing and buying books.',
+    description:
+      'BookCam is an online bookstore website where visitors can browse books and shop online. It is built to be easy to use on both phones and desktops and is deployed live on Vercel.',
+    tech: ['Web Development', 'Responsive Design', 'Vercel'],
+    image: '',
+    gradient: 'linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%)',
+    liveUrl: 'https://book-cam.vercel.app/',
+    githubUrl: '',
+    features: [
+      'Browse books online',
+      'Responsive layout for mobile and desktop',
+      'Deployed live on Vercel',
+    ],
+    role: 'Developer',
+    year: '2026',
+    status: 'Live',
+    gallery: [],
+  },
+
+
   {
     id: 'block-paradise',
     title: 'Block Paradise – Building Blocks & Blind Boxes',
@@ -58,25 +81,5 @@ export const defaultProjects = [
     status: 'Live',
     gallery: [],
   },
-    {
-    id: 'bookcam',
-    title: 'BookCam – Online Bookstore',
-    short: 'An online bookstore for browsing and buying books.',
-    description:
-      'BookCam is an online bookstore website where visitors can browse books and shop online. It is built to be easy to use on both phones and desktops and is deployed live on Vercel.',
-    tech: ['Web Development', 'Responsive Design', 'Vercel'],
-    image: '',
-    gradient: 'linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%)',
-    liveUrl: 'https://book-cam.vercel.app/',
-    githubUrl: '',
-    features: [
-      'Browse books online',
-      'Responsive layout for mobile and desktop',
-      'Deployed live on Vercel',
-    ],
-    role: 'Developer',
-    year: '2026',
-    status: 'Live',
-    gallery: [],
-  },
+
 ]
